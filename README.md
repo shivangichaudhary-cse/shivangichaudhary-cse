@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/banner.png" width="100%" alt="Shivangi Chaudhary - Profile Banner" />
+  <img src="Lavender Chibi Portfolio Banner.png" width="100%" alt="Shivangi Chaudhary - Profile Banner" />
 </p>
 # Hi, I'm Shivangi 👋🏻
 
