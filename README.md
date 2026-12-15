@@ -1,6 +1,7 @@
 <p align="center">
   <img src="Lavender Chibi Portfolio Banner.png" width="100%" alt="Shivangi Chaudhary - Profile Banner" />
 </p>
+
 # Hi, I'm Shivangi 👋🏻
 
 First-year Computer Science undergraduate (AI/ML) interested in understanding how things work beneath the surface, not just getting them to work.
